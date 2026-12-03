@@ -6,18 +6,28 @@ Maintained by **[ProFormaPlan](https://www.proformaplan.com?utm_source=github&ut
 
 ---
 
-## Direct Download — Free Unlocked 8-Tab Excel Workbook (.xlsx)
+## Direct Downloads — 6 Free Unlocked 8-Tab Industry Excel Workbooks (.xlsx)
 
-Download directly from this repository (sample business: *Harbor & Hearth Kitchen*, Full-Service Neighborhood Bistro, NAICS `722511`):
-- **[`templates/sba-5yr-3-statement-financial-model-sample.xlsx`](./templates/sba-5yr-3-statement-financial-model-sample.xlsx)** — **8 formula-linked tabs, 979 live Excel formulas**, zero locked sheets, zero macros; opens cleanly in Microsoft Excel, Google Sheets, and LibreOffice Calc:
-  1. `1_Summary_Dashboard` (40 formulas) — Executive Financial Summary, Year 1–5 KPIs, and SBA SOP 50 10 8.1 DSCR scorecard
-  2. `2_Assumptions` (3 formulas) — Blue-cell editable revenue, COGS, payroll, OpEx, AR/Inventory/AP working capital, and debt inputs
-  3. `3_Monthly_Y1_PL` (338 formulas) — Year 1 12-month P&L and cash flow ramp with working capital and liquidity tracking
-  4. `4_5Yr_Income_Stmt` (100 formulas) — 5-Year Pro Forma Income Statement driven by Year 1 monthly ramp and growth/inflation assumptions
-  5. `5_5Yr_Cash_Flow` (50 formulas) — 5-Year Indirect Statement of Cash Flows linked to P&L, working capital deltas, and debt amortization
-  6. `6_5Yr_Balance_Sheet` (93 formulas) — Opening (Month 0) through Year 5 Balance Sheet with automated **`$0.00`** Accounting Tie-Out Check
-  7. `7_SBA_Debt_Schedule` (330 formulas) — Annual debt service & DSCR summary linked to a 60-month level-payment amortization schedule
-  8. `9_Startup_and_Staffing` (25 formulas) — Uses & Sources capital deployment, fully burdened staffing schedule, and unit break-even analysis
+Every workbook below is **unlocked, macro-free, and built with 979 live Excel formulas across 8 linked tabs** tying the Balance Sheet (`Assets - Liabilities - Equity`) to **`$0.00`** across all 60 months. Open directly in Microsoft Excel, Google Sheets, or LibreOffice Calc:
+
+| Industry Sample Workbook (Direct `.xlsx`) | NAICS | Startup Uses | Y1 Revenue | Y1 DSCR | Customize Free Online |
+|---|---:|---:|---:|---:|---|
+| **[Restaurant / Bistro Pro Forma (`sba-5yr-3-statement-financial-model-sample.xlsx`)](./templates/sba-5yr-3-statement-financial-model-sample.xlsx)** | `722511` | $400,000 | $1,297,175 | 4.44x | [Customize Restaurant →](https://www.proformaplan.com/industries/restaurant?utm_source=github&utm_campaign=oss_templates) |
+| **[Short-Term Rental Pro Forma (`short-term-rental-5yr-pro-forma-excel.xlsx`)](./templates/short-term-rental-5yr-pro-forma-excel.xlsx)** | `721199` | $550,000 | $407,835 | 2.89x | [Customize STR Portfolio →](https://www.proformaplan.com/industries/real-estate?utm_source=github&utm_campaign=oss_templates) |
+| **[Commercial Cleaning & Janitorial Pro Forma (`commercial-cleaning-janitorial-5yr-pro-forma-excel.xlsx`)](./templates/commercial-cleaning-janitorial-5yr-pro-forma-excel.xlsx)** | `561720` | $150,000 | $523,088 | 3.42x | [Customize Cleaning →](https://www.proformaplan.com/industries/cleaning?utm_source=github&utm_campaign=oss_templates) |
+| **[Trucking & Freight Pro Forma (`trucking-freight-5yr-pro-forma-excel.xlsx`)](./templates/trucking-freight-5yr-pro-forma-excel.xlsx)** | `484110` | $280,000 | $701,730 | 2.61x | [Customize Trucking →](https://www.proformaplan.com/industries/trucking?utm_source=github&utm_campaign=oss_templates) |
+| **[Coffee Shop & Bakery Pro Forma (`coffee-shop-5yr-pro-forma-excel.xlsx`)](./templates/coffee-shop-5yr-pro-forma-excel.xlsx)** | `722515` | $260,000 | $687,040 | 3.84x | [Customize Coffee Shop →](https://www.proformaplan.com/industries/coffee-shop?utm_source=github&utm_campaign=oss_templates) |
+| **[Food Truck Pro Forma (`food-truck-5yr-pro-forma-excel.xlsx`)](./templates/food-truck-5yr-pro-forma-excel.xlsx)** | `722330` | $160,000 | $447,480 | 4.79x | [Customize Food Truck →](https://www.proformaplan.com/industries/food-truck?utm_source=github&utm_campaign=oss_templates) |
+
+Each 8-tab workbook contains:
+1. `1_Summary_Dashboard` (40 formulas) — Executive Financial Summary, Year 1–5 KPIs, and SBA SOP 50 10 8.1 DSCR scorecard
+2. `2_Assumptions` (3 formulas) — Blue-cell editable revenue, COGS, payroll, OpEx, AR/Inventory/AP working capital, and debt inputs
+3. `3_Monthly_Y1_PL` (338 formulas) — Year 1 12-month P&L and cash flow ramp with working capital and liquidity tracking
+4. `4_5Yr_Income_Stmt` (100 formulas) — 5-Year Pro Forma Income Statement driven by Year 1 monthly ramp and growth/inflation assumptions
+5. `5_5Yr_Cash_Flow` (50 formulas) — 5-Year Indirect Statement of Cash Flows linked to P&L, working capital deltas, and debt amortization
+6. `6_5Yr_Balance_Sheet` (93 formulas) — Opening (Month 0) through Year 5 Balance Sheet with automated **`$0.00`** Accounting Tie-Out Check
+7. `7_SBA_Debt_Schedule` (330 formulas) — Annual debt service & DSCR summary linked to a 60-month level-payment amortization schedule
+8. `9_Startup_and_Staffing` (25 formulas) — Uses & Sources capital deployment, fully burdened staffing schedule, and unit break-even analysis
 
 ---
 

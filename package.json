@@ -1,0 +1,11 @@
+{
+  "name": "sba-5yr-financial-model-excel",
+  "version": "1.0.0",
+  "description": "Free unlocked 8-tab 5-year 3-statement Excel financial model (.xlsx, 979 formulas, $0.00 balance check) + deterministic TypeScript SBA 7(a) DSCR, Break-Even, and Business Acquisition calculators across 24 US NAICS industries.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://www.proformaplan.com",
+  "scripts": {
+    "test": "node --experimental-strip-types src/breakeven.test.ts && node --experimental-strip-types src/sbaLoan.test.ts && node --experimental-strip-types src/acquisition.test.ts"
+  }
+}

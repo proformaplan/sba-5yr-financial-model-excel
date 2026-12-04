@@ -6,7 +6,7 @@ Maintained by **[ProFormaPlan](https://www.proformaplan.com?utm_source=github&ut
 
 ---
 
-## Direct Downloads — 6 Free Unlocked 8-Tab Industry Excel Workbooks (.xlsx)
+## Direct Downloads — 10 Free Unlocked 8-Tab Industry Excel Workbooks (.xlsx)
 
 Every workbook below is **unlocked, macro-free, and built with 979 live Excel formulas across 8 linked tabs** tying the Balance Sheet (`Assets - Liabilities - Equity`) to **`$0.00`** across all 60 months. Open directly in Microsoft Excel, Google Sheets, or LibreOffice Calc:
 
@@ -18,6 +18,10 @@ Every workbook below is **unlocked, macro-free, and built with 979 live Excel fo
 | **[Trucking & Freight Pro Forma (`trucking-freight-5yr-pro-forma-excel.xlsx`)](./templates/trucking-freight-5yr-pro-forma-excel.xlsx)** | `484110` | $280,000 | $701,730 | 2.61x | [Customize Trucking →](https://www.proformaplan.com/industries/trucking?utm_source=github&utm_campaign=oss_templates) |
 | **[Coffee Shop & Bakery Pro Forma (`coffee-shop-5yr-pro-forma-excel.xlsx`)](./templates/coffee-shop-5yr-pro-forma-excel.xlsx)** | `722515` | $260,000 | $687,040 | 3.84x | [Customize Coffee Shop →](https://www.proformaplan.com/industries/coffee-shop?utm_source=github&utm_campaign=oss_templates) |
 | **[Food Truck Pro Forma (`food-truck-5yr-pro-forma-excel.xlsx`)](./templates/food-truck-5yr-pro-forma-excel.xlsx)** | `722330` | $160,000 | $447,480 | 4.79x | [Customize Food Truck →](https://www.proformaplan.com/industries/food-truck?utm_source=github&utm_campaign=oss_templates) |
+| **[Express Laundromat Pro Forma (`laundromat-5yr-pro-forma-excel.xlsx`)](./templates/laundromat-5yr-pro-forma-excel.xlsx)** | `812310` | $400,000 | $523,153 | 3.76x | [Customize Laundromat →](https://www.proformaplan.com/industries/laundromat?utm_source=github&utm_campaign=oss_templates) |
+| **[HVAC & Plumbing Contractor Pro Forma (`hvac-plumbing-5yr-pro-forma-excel.xlsx`)](./templates/hvac-plumbing-5yr-pro-forma-excel.xlsx)** | `238220` | $220,000 | $606,056 | 2.07x | [Customize HVAC & Plumbing →](https://www.proformaplan.com/industries/hvac-plumbing?utm_source=github&utm_campaign=oss_templates) |
+| **[Home Health & Senior Care Pro Forma (`home-health-5yr-pro-forma-excel.xlsx`)](./templates/home-health-5yr-pro-forma-excel.xlsx)** | `621610` | $120,000 | $1,231,140 | 11.48x | [Customize Home Health →](https://www.proformaplan.com/industries/home-health?utm_source=github&utm_campaign=oss_templates) |
+| **[Daycare & Early Learning Pro Forma (`daycare-5yr-pro-forma-excel.xlsx`)](./templates/daycare-5yr-pro-forma-excel.xlsx)** | `624410` | $300,000 | $950,832 | 3.33x | [Customize Daycare →](https://www.proformaplan.com/industries/daycare?utm_source=github&utm_campaign=oss_templates) |
 
 Each 8-tab workbook contains:
 1. `1_Summary_Dashboard` (40 formulas) — Executive Financial Summary, Year 1–5 KPIs, and SBA SOP 50 10 8.1 DSCR scorecard

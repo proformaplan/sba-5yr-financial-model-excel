@@ -6,7 +6,7 @@ Maintained by **[ProFormaPlan](https://www.proformaplan.com?utm_source=github&ut
 
 ---
 
-## Direct Downloads — 10 Free Unlocked 8-Tab Industry Excel Workbooks (.xlsx)
+## Direct Downloads — 15 Free Unlocked 8-Tab Industry Excel Workbooks (.xlsx)
 
 Every workbook below is **unlocked, macro-free, and built with 979 live Excel formulas across 8 linked tabs** tying the Balance Sheet (`Assets - Liabilities - Equity`) to **`$0.00`** across all 60 months. Open directly in Microsoft Excel, Google Sheets, or LibreOffice Calc:
 
@@ -22,6 +22,11 @@ Every workbook below is **unlocked, macro-free, and built with 979 live Excel fo
 | **[HVAC & Plumbing Contractor Pro Forma (`hvac-plumbing-5yr-pro-forma-excel.xlsx`)](./templates/hvac-plumbing-5yr-pro-forma-excel.xlsx)** | `238220` | $220,000 | $606,056 | 2.07x | [Customize HVAC & Plumbing →](https://www.proformaplan.com/industries/hvac-plumbing?utm_source=github&utm_campaign=oss_templates) |
 | **[Home Health & Senior Care Pro Forma (`home-health-5yr-pro-forma-excel.xlsx`)](./templates/home-health-5yr-pro-forma-excel.xlsx)** | `621610` | $120,000 | $1,231,140 | 11.48x | [Customize Home Health →](https://www.proformaplan.com/industries/home-health?utm_source=github&utm_campaign=oss_templates) |
 | **[Daycare & Early Learning Pro Forma (`daycare-5yr-pro-forma-excel.xlsx`)](./templates/daycare-5yr-pro-forma-excel.xlsx)** | `624410` | $300,000 | $950,832 | 3.33x | [Customize Daycare →](https://www.proformaplan.com/industries/daycare?utm_source=github&utm_campaign=oss_templates) |
+| **[Auto Repair & Detailing Shop Pro Forma (`auto-repair-shop-5yr-pro-forma-excel.xlsx`)](./templates/auto-repair-shop-5yr-pro-forma-excel.xlsx)** | `811111` | $260,000 | $667,968 | 2.17x | [Customize Auto Repair →](https://www.proformaplan.com/industries/auto-repair?utm_source=github&utm_campaign=oss_templates) |
+| **[Dental & Outpatient Practice Pro Forma (`dental-practice-5yr-pro-forma-excel.xlsx`)](./templates/dental-practice-5yr-pro-forma-excel.xlsx)** | `621210` | $450,000 | $940,341 | 2.30x | [Customize Dental Practice →](https://www.proformaplan.com/industries/dental-clinic?utm_source=github&utm_campaign=oss_templates) |
+| **[Express Car Wash Pro Forma (`car-wash-5yr-pro-forma-excel.xlsx`)](./templates/car-wash-5yr-pro-forma-excel.xlsx)** | `811192` | $480,000 | $550,688 | 2.00x | [Customize Car Wash →](https://www.proformaplan.com/industries/car-wash?utm_source=github&utm_campaign=oss_templates) |
+| **[General Contractor & Remodeling Pro Forma (`general-contractor-5yr-pro-forma-excel.xlsx`)](./templates/general-contractor-5yr-pro-forma-excel.xlsx)** | `236220` | $250,000 | $1,410,750 | 4.02x | [Customize General Contractor →](https://www.proformaplan.com/industries/construction?utm_source=github&utm_campaign=oss_templates) |
+| **[Gym & Boutique Fitness Studio Pro Forma (`gym-fitness-studio-5yr-pro-forma-excel.xlsx`)](./templates/gym-fitness-studio-5yr-pro-forma-excel.xlsx)** | `713940` | $250,000 | $619,905 | 4.89x | [Customize Gym & Fitness →](https://www.proformaplan.com/industries/gym-fitness?utm_source=github&utm_campaign=oss_templates) |
 
 Each 8-tab workbook contains:
 1. `1_Summary_Dashboard` (40 formulas) — Executive Financial Summary, Year 1–5 KPIs, and SBA SOP 50 10 8.1 DSCR scorecard

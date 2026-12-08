@@ -6,7 +6,7 @@ Maintained by **[ProFormaPlan](https://www.proformaplan.com?utm_source=github&ut
 
 ---
 
-## Direct Downloads — 15 Free Unlocked 8-Tab Industry Excel Workbooks (.xlsx)
+## Direct Downloads — All 24 Free Unlocked 8-Tab Industry Excel Workbooks (.xlsx)
 
 Every workbook below is **unlocked, macro-free, and built with 979 live Excel formulas across 8 linked tabs** tying the Balance Sheet (`Assets - Liabilities - Equity`) to **`$0.00`** across all 60 months. Open directly in Microsoft Excel, Google Sheets, or LibreOffice Calc:
 
@@ -27,6 +27,15 @@ Every workbook below is **unlocked, macro-free, and built with 979 live Excel fo
 | **[Express Car Wash Pro Forma (`car-wash-5yr-pro-forma-excel.xlsx`)](./templates/car-wash-5yr-pro-forma-excel.xlsx)** | `811192` | $480,000 | $550,688 | 2.00x | [Customize Car Wash →](https://www.proformaplan.com/industries/car-wash?utm_source=github&utm_campaign=oss_templates) |
 | **[General Contractor & Remodeling Pro Forma (`general-contractor-5yr-pro-forma-excel.xlsx`)](./templates/general-contractor-5yr-pro-forma-excel.xlsx)** | `236220` | $250,000 | $1,410,750 | 4.02x | [Customize General Contractor →](https://www.proformaplan.com/industries/construction?utm_source=github&utm_campaign=oss_templates) |
 | **[Gym & Boutique Fitness Studio Pro Forma (`gym-fitness-studio-5yr-pro-forma-excel.xlsx`)](./templates/gym-fitness-studio-5yr-pro-forma-excel.xlsx)** | `713940` | $250,000 | $619,905 | 4.89x | [Customize Gym & Fitness →](https://www.proformaplan.com/industries/gym-fitness?utm_source=github&utm_campaign=oss_templates) |
+| **[Craft Brewery, Taproom & Bar Pro Forma (`craft-brewery-bar-5yr-pro-forma-excel.xlsx`)](./templates/craft-brewery-bar-5yr-pro-forma-excel.xlsx)** | `722410` | $380,000 | $836,600 | 2.33x | [Customize Craft Brewery →](https://www.proformaplan.com/industries/bar-brewery?utm_source=github&utm_campaign=oss_templates) |
+| **[Pet Boarding & Dog Daycare Pro Forma (`pet-boarding-dog-daycare-5yr-pro-forma-excel.xlsx`)](./templates/pet-boarding-dog-daycare-5yr-pro-forma-excel.xlsx)** | `812910` | $230,000 | $508,635 | 2.08x | [Customize Pet Boarding →](https://www.proformaplan.com/industries/pet-boarding?utm_source=github&utm_campaign=oss_templates) |
+| **[Hair Salon & Aesthetics MedSpa Pro Forma (`hair-salon-medspa-5yr-pro-forma-excel.xlsx`)](./templates/hair-salon-medspa-5yr-pro-forma-excel.xlsx)** | `812112` | $220,000 | $706,994 | 2.73x | [Customize Hair Salon & MedSpa →](https://www.proformaplan.com/industries/salon-medspa?utm_source=github&utm_campaign=oss_templates) |
+| **[E-Commerce & DTC Brand Pro Forma (`ecommerce-dtc-brand-5yr-pro-forma-excel.xlsx`)](./templates/ecommerce-dtc-brand-5yr-pro-forma-excel.xlsx)** | `454110` | $180,000 | $789,360 | 4.19x | [Customize E-Commerce Brand →](https://www.proformaplan.com/industries/ecommerce?utm_source=github&utm_campaign=oss_templates) |
+| **[Commercial & Residential Landscaping Pro Forma (`landscaping-lawn-care-5yr-pro-forma-excel.xlsx`)](./templates/landscaping-lawn-care-5yr-pro-forma-excel.xlsx)** | `561730` | $175,000 | $496,432 | 2.33x | [Customize Landscaping →](https://www.proformaplan.com/industries/landscaping?utm_source=github&utm_campaign=oss_templates) |
+| **[Smart Micro-Market & Vending Route Pro Forma (`vending-route-micro-market-5yr-pro-forma-excel.xlsx`)](./templates/vending-route-micro-market-5yr-pro-forma-excel.xlsx)** | `454210` | $220,000 | $567,600 | 4.07x | [Customize Vending Route →](https://www.proformaplan.com/industries/vending?utm_source=github&utm_campaign=oss_templates) |
+| **[Security Guard & Patrol Services Pro Forma (`security-guard-patrol-5yr-pro-forma-excel.xlsx`)](./templates/security-guard-patrol-5yr-pro-forma-excel.xlsx)** | `561612` | $225,000 | $739,200 | 1.52x | [Customize Security Guard →](https://www.proformaplan.com/industries/security?utm_source=github&utm_campaign=oss_templates) |
+| **[B2B Consulting & Advisory Firm Pro Forma (`consulting-advisory-firm-5yr-pro-forma-excel.xlsx`)](./templates/consulting-advisory-firm-5yr-pro-forma-excel.xlsx)** | `541611` | $100,000 | $588,000 | 6.88x | [Customize Consulting Firm →](https://www.proformaplan.com/industries/consulting?utm_source=github&utm_campaign=oss_templates) |
+| **[Apparel & Clothing Brand Pro Forma (`clothing-brand-apparel-5yr-pro-forma-excel.xlsx`)](./templates/clothing-brand-apparel-5yr-pro-forma-excel.xlsx)** | `458110` | $165,000 | $492,720 | 2.11x | [Customize Clothing Brand →](https://www.proformaplan.com/industries/clothing-brand?utm_source=github&utm_campaign=oss_templates) |
 
 Each 8-tab workbook contains:
 1. `1_Summary_Dashboard` (40 formulas) — Executive Financial Summary, Year 1–5 KPIs, and SBA SOP 50 10 8.1 DSCR scorecard

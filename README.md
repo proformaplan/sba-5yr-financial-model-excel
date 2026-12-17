@@ -1,17 +1,18 @@
-# SBA 7(a) Acquisition Business Plan & 24-Month Financial Projections (SOP 50 10 8.1)
+# SBA 7(a) Business Plan & 24-Month Seasonal Financial Projections (SOP 50 10 8.1)
 
-Open-source TypeScript underwriting formulas and a redacted 7-tab formula-linked Excel sample workbook (**24-month monthly + 5-year annual projections**) for SBA 7(a) business acquisitions under **SBA SOP 50 10 8.1** (effective October 1, 2026), maintained by [ProFormaPlan](https://www.proformaplan.com/).
+Open-source TypeScript underwriting formulas and a redacted bank-ready SBA 7(a) sample package (**8-page Bank Plan PDF + separate 2-page Buyer-Only LOI Brief + 7-tab seasonal 24-month & 5-year Excel workbook**) under **SBA SOP 50 10 8.1** (effective October 1, 2026), maintained by [ProFormaPlan](https://www.proformaplan.com/).
 
 ## Downloadable Redacted Sample Lender Pack (`samples/`)
 
-Inspect a real Commercial HVAC & Plumbing ($785,000 asking price) SBA 7(a) lender package generated under SOP 50 10 8.1:
+Inspect a real Dallas, TX Commercial HVAC & Plumbing ($785,000 asking price, repriced to $749,598 Option A bankable price) SBA 7(a) lender package under SOP 50 10 8.1:
 
-- **[proformaplan-sample-hvac-785k-redacted.xlsx](./samples/proformaplan-sample-hvac-785k-redacted.xlsx)** - 7 formula-linked Excel tabs, 1,558 live formulas, bank-required **24-month monthly operating & cash flow projections** (Months 1-24) plus 5-year annual P&L, cash flow, and balance sheet, explicit financed SBA guaranty fee ($15,433.81), 120-month standby seller-note amortization waterfall, 5x5 Purchase Price x Interest Rate DSCR sensitivity matrix, and $0.00 balance sheet tie-out across Opening and Years 1 to 5.
-- **[proformaplan-sample-acquisition-plan-hvac-785k.pdf](./samples/proformaplan-sample-acquisition-plan-hvac-785k.pdf)** - 3-page SBA 7(a) Acquisition Business Plan & LOI Reprice Letter showing how $24,000 in lender add-back haircuts drop seller headline DSCR from 1.41x to 1.20x and establish a $749,598 max bankable LOI price.
+- **[proformaplan-sample-acquisition-plan-hvac-785k.pdf](./samples/proformaplan-sample-acquisition-plan-hvac-785k.pdf)** - Clean 8-page bank-ready SBA 7(a) Acquisition Business Plan framed strictly on the bankable Option A capital stack ($749,598 price, $657,107 SBA loan, $14,785 financed guaranty fee, 1.25x historical DSCR / 1.35x Year 1 DSCR), seasonal 24-month cash liquidity proof ($12,257 minimum trough cash proving $35K working capital), itemized COGS & OpEx assumptions, redacted principal bio & Texas TDLR TACLA license transition, and $0.00 balance sheet tie-out Y0-Y5.
+- **[proformaplan-sample-hvac-785k-redacted.xlsx](./samples/proformaplan-sample-hvac-785k-redacted.xlsx)** - 7 formula-linked Excel tabs, 1,938 live formulas, seasonal Dallas HVAC **24-month monthly operating & cash flow projections** (May-Sep 55% cooling peak vs. Nov-Feb 22.6% shoulder) plus 5-year annual P&L, cash flow, balance sheet, explicit financed SBA guaranty fee, 120-month standby seller-note waterfall, 5x5 Purchase Price x Interest Rate DSCR sensitivity matrix, and $0.00 balance sheet tie-out across Opening and Years 1 to 5.
+- **[proformaplan-sample-loi-reprice-memo.pdf](./samples/proformaplan-sample-loi-reprice-memo.pdf)** - Separate 2-page Buyer-Only LOI Negotiation Brief (clearly marked DO NOT SUBMIT TO SBA LENDER) comparing Seller Asking ($785K, 1.20x) vs. Option A ($749,598, 1.25x) vs. Option B ($785K with $114K full-life standby seller note, 1.25x), plus a ready-to-send LOI Reprice Letter.
 
-## Run a Free Deal Reality Check on Your Own Deal
+## Free 100% Ungated SBA 7(a) DSCR Calculator (No Signup)
 
-Upload a broker CIM, QuickBooks P&L, or 3-year tax return PDF (or paste BizBuySell listing text) at **[www.proformaplan.com](https://www.proformaplan.com/)** to check:
+Test any acquisition or expansion deal right in your browser with zero email gate at **[www.proformaplan.com/calculator](https://www.proformaplan.com/calculator)**:
 
 - **Historical DSCR vs. SOP 50 10 8.1:** 1.25x minimum for Initial Acquisitions / Buyouts; 1.15x minimum for Same-NAICS Expansions.
 - **Add-Back Risk Audit:** Flags discretionary personal expenses (50% haircut) and projected synergies (100% disallowed) that SBA PLP underwriters reject.
@@ -36,13 +37,13 @@ Upload a broker CIM, QuickBooks P&L, or 3-year tax return PDF (or paste BizBuySe
 - `src/sbaLoan.ts`: SBA 7(a) monthly amortization and statutory guaranty fee schedule.
 - `src/breakeven.ts`: Unit-economics break-even helper.
 
-## Complete Bank-Required SBA 7(a) Lender Packages
+## Custom SBA 7(a) Business Plan & Financial Projections ($0 Upfront)
 
-Generate a populated 7-tab formula-linked **24-Month & 5-Year Excel Model (`.xlsx`)**, editable **SBA 7(a) Acquisition Business Plan (`.docx` + `.pdf`)** with 90-Day Post-Close Plan and Forms 1919/413/155/4506-C checklist, and editable **LOI Reprice & Standby Seller-Note Letter (`.docx` + `.pdf`)**:
+Need a lender-ready SBA 7(a) package built from your actual P&L, 3-year business tax returns, broker CIM, or deal notes (acquisitions, expansions, equipment loans, or new ventures)?
 
-- **$29 Instant SBA Lender Pack:** Instant self-serve download, one-time fee, 30-day unconditional refund guarantee.
-- **$249 24-Hour Custom Deal Package:** Full raw CIM, QuickBooks P&L, and 3-year business tax return reconciliation audit, custom Acquisition Business Plan & 24-month forecast delivered within 24 hours, plus 1 banker revision round.
+- **$0 Upfront Custom 2-Hour Draft:** Upload your files or numbers at **[www.proformaplan.com](https://www.proformaplan.com/)** (no credit card required). Receive a custom watermarked SBA 7(a) business plan draft and seasonal 24-month Excel preview within 2 hours.
+- **Pay $299 Flat Only After Approval:** Approve your draft to unlock the clean editable Word (`.docx`), bank-ready PDF, unlocked 7-tab formula Excel workbook (`.xlsx`), separate Buyer-Only LOI Brief (for acquisitions), and 1 free banker revision round. Backed by an unconditional 30-day refund guarantee.
 
-Start at **[www.proformaplan.com](https://www.proformaplan.com)** or inspect the live walkthrough at **[www.proformaplan.com/sample](https://www.proformaplan.com/sample)**.
+Start at **[www.proformaplan.com](https://www.proformaplan.com)**, try the ungated calculator at **[www.proformaplan.com/calculator](https://www.proformaplan.com/calculator)**, or inspect the live sample walkthrough at **[www.proformaplan.com/sample](https://www.proformaplan.com/sample)**.
 
-*Disclaimer: ProFormaPlan provides financial modeling software for informational and preparation purposes. It is not a CPA firm, law firm, business broker, or SBA lender, and does not guarantee loan approval.*
+*Disclaimer: ProFormaPlan provides financial modeling software and preparation tools for informational purposes. It is not a CPA firm, law firm, business broker, or SBA lender, and does not guarantee loan approval.*

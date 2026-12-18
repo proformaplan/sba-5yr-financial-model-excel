@@ -38,6 +38,16 @@ Test any acquisition or expansion deal right in your browser with zero email gat
 - `src/sbaLoan.ts`: SBA 7(a) monthly amortization and statutory guaranty fee schedule.
 - `src/breakeven.ts`: Unit-economics break-even helper.
 
+## Flagship Unlocked 7-Tab Industry Excel Models ($49-$79) & Free 12-Month Downloads
+
+Download a **zero-gate Free 12-Month Industry Excel Template (`.xlsx`)** across 24 industries at **[www.proformaplan.com/financial-projections-template](https://www.proformaplan.com/financial-projections-template)**, or unlock our flagship 7-tab institutional Excel workbooks (`1,355–1,625` live dynamic formulas, zero macros, zero password locks, exact `$0.00` balance sheet tie-out Years 0 through 5) at **[www.proformaplan.com/templates](https://www.proformaplan.com/templates)**:
+
+- **[SBA 7(a) Business Acquisition & Standby Seller-Note Model ($49)](https://www.proformaplan.com/templates/sba-7a-acquisition-model)** - 1,392 live formulas, SOP 50 10 8.1 SDE normalization, 5% cash + 5% full-standby seller note equity check, 24-month cash flow & 5-year 3-statement model.
+- **[Dental Practice 5-Operatory De Novo & Acquisition Model ($79)](https://www.proformaplan.com/templates/dental-practice-pro-forma)** - 1,625 live formulas, Doctor vs. Hygiene mix, 22% PPO write-offs, lab/supplies ratios, and 60-day insurance credentialing AR lag across Months 1-24.
+- **[MedSpa & Medical Aesthetics 4-Room Pro Forma ($79)](https://www.proformaplan.com/templates/medspa-aesthetics-pro-forma)** - 1,559 live formulas across Injectables, Laser/Devices, Recurring Auto-Billed Memberships, and Skincare with stream-level COGS, MD retainer, and injector commissions.
+- **[Franchise FDD Item 7 & Item 19 SBA 7(a) Model ($79)](https://www.proformaplan.com/templates/franchise-fdd-sba-model)** - 1,411 live formulas mapping FDD Item 7 startup investment, Item 6 variable royalty/ad fees, and a live `CHOOSE` Item 19 Quartile scenario switcher.
+- **[Commercial Landlord Lease & Retail Buildout Pro Forma ($69)](https://www.proformaplan.com/templates/commercial-landlord-lease-pro-forma)** - 1,355 live formulas modeling TI allowances, base + NNN escalations, 3-month free rent abatement, and automatic Occupancy Ratio (<=10%) & Prime Cost (<=62%) tests.
+
 ## Instant Self-Serve Lender Pack ($49) & Custom 2-Hour SBA Desk ($0 Upfront)
 
 Need a lender-ready SBA 7(a) package built from your numbers, P&L, 3-year business tax returns, or broker CIM?
